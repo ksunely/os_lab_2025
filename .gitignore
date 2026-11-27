@@ -5,3 +5,10 @@ lab3/src/run_sequential
 
 # Объектные файлы
 *.o
+
+# macOS и Python
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
